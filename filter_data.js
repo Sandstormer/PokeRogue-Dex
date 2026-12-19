@@ -1,5 +1,5 @@
-const gameVersion = "1.12.3.0";
-const latestDate = "2026-12-12";
+const gameVersion = "1.12.3.2";
+const latestDate = "2026-12-19";
 const typeColors = [
 '#ADBD21',
 '#735A4A',
